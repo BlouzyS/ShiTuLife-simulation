@@ -1,0 +1,3251 @@
+{
+  "generatedAt": "2026-12-20T06:48:38.364Z",
+  "durationMs": 6579,
+  "config": {
+    "seedsPerStandardCombo": 30,
+    "seedsPerQuickCombo": 3,
+    "strategies": [
+      "random",
+      "performance",
+      "public",
+      "balanced",
+      "recovery"
+    ],
+    "difficulties": [
+      "easy",
+      "standard",
+      "challenge"
+    ],
+    "presets": [
+      "grassroots",
+      "scholar",
+      "coordinator",
+      "technician",
+      "economist"
+    ],
+    "balance": {
+      "baseAbility": 30,
+      "extraAbilityPoints": 60,
+      "maxExtraPerAbility": 20,
+      "startYear": 2026,
+      "minEntryAge": 22,
+      "maxEntryAge": 30,
+      "maxStandardEventsPerYear": 2,
+      "maxQuickEventsPerYear": 1,
+      "maxManualSlots": 3,
+      "historyMax": 40,
+      "baseMetrics": {
+        "performance": 55,
+        "orgTrust": 55,
+        "publicReputation": 55,
+        "collaboration": 55,
+        "integrity": 80,
+        "experience": 8
+      },
+      "basePersonal": {
+        "health": 82,
+        "stress": 30,
+        "family": 62,
+        "finance": 48,
+        "risk": 0
+      },
+      "retirement": {
+        "baseAge": 60,
+        "minAge": 55,
+        "maxAge": 65,
+        "rankAges": {
+          "6": 62,
+          "7": 65,
+          "8": 65
+        },
+        "lowHealthThreshold": 30,
+        "lowHealthAge": 58,
+        "healthExitThreshold": 15,
+        "severeStressThreshold": 98
+      },
+      "annual": {
+        "weights": {
+          "workPerformance": 0.25,
+          "governanceEffectiveness": 0.2,
+          "orgTrust": 0.2,
+          "publicEvaluation": 0.15,
+          "capabilityFit": 0.1,
+          "compliance": 0.1
+        },
+        "grades": [
+          {
+            "min": 85,
+            "grade": "优秀"
+          },
+          {
+            "min": 75,
+            "grade": "良好"
+          },
+          {
+            "min": 60,
+            "grade": "合格"
+          },
+          {
+            "min": 0,
+            "grade": "需改进"
+          }
+        ],
+        "decay": {
+          "performance": 0.02,
+          "orgTrust": 0.015,
+          "publicReputation": 0.02,
+          "collaboration": 0.02
+        },
+        "drift": {
+          "stressPerYear": 0.5,
+          "familyPerYear": -0.8,
+          "healthAgeStart": 40,
+          "healthAgePenalty": 0.8,
+          "healthAgeSecondStart": 50,
+          "healthAgeSecondPenalty": 0.9,
+          "healthStressThreshold": 60,
+          "healthStressFactor": 0.05,
+          "riskDecayPerYear": 1
+        },
+        "governanceScore": {
+          "base": 40,
+          "levelWeight": 0.3,
+          "improvementWeight": 1.6,
+          "startLevelWeight": 0.04,
+          "qualityWeight": 10,
+          "qualityBaseline": 0.75,
+          "needWeight": 15
+        },
+        "compliance": {
+          "integrityWeight": 0.72,
+          "collaborationWeight": 0.18,
+          "lowRiskWeight": 0.1,
+          "restrictionPenalty": 15
+        }
+      },
+      "promotion": {
+        "minAge": [
+          0,
+          24,
+          27,
+          30,
+          34,
+          38,
+          42,
+          46,
+          50
+        ],
+        "minYears": [
+          0,
+          2,
+          3,
+          3,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "minScore": [
+          0,
+          58,
+          62,
+          66,
+          69,
+          72,
+          75,
+          78,
+          81
+        ],
+        "baseOpportunity": [
+          0,
+          0.85,
+          0.85,
+          0.6,
+          0.6,
+          0.4,
+          0.4,
+          0.08,
+          0.07
+        ],
+        "benchmark": [
+          0,
+          47,
+          51,
+          55,
+          59,
+          63,
+          67,
+          71,
+          75
+        ],
+        "minFit": [
+          0,
+          38,
+          40,
+          42,
+          44,
+          46,
+          48,
+          50,
+          53
+        ],
+        "minDomains": [
+          0,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          3,
+          3
+        ],
+        "minChains": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          2,
+          2
+        ],
+        "logisticScale": 10,
+        "vacancyMin": 0.72,
+        "vacancyMax": 1.2,
+        "minProbability": 0.02,
+        "maxProbability": 0.92,
+        "cooldownYears": 1,
+        "competitionWeights": {
+          "recentAverage": 0.45,
+          "capabilityFit": 0.25,
+          "maturity": 0.15,
+          "orgTrust": 0.15
+        },
+        "maturity": {
+          "base": 45,
+          "perYearsInRank": 4,
+          "perDomain": 5,
+          "perChain": 4,
+          "perYearsInSystem": 0.3
+        },
+        "transferChance": 0.16,
+        "transferMinYearsInDomain": 4,
+        "promotionFinanceBonus": 1.5,
+        "promotionOrgTrustBonus": 0.5
+      },
+      "focus": {
+        "qualityBase": 0.55,
+        "qualitySlope": 0.55,
+        "abilityGrowthMultiplier": 2.6,
+        "minQuality": 0.55,
+        "maxQuality": 1.15,
+        "repeatGrace": 2,
+        "repeatPenalty": 0.78
+      },
+      "pace": {
+        "backfireQualityWeight": 0.12,
+        "backfireStressThreshold": 70,
+        "backfireStressExtra": 0.05,
+        "breakthroughQualityWeight": 0.15,
+        "backfire": {
+          "performance": -2,
+          "orgTrust": -1,
+          "stress": 2.5,
+          "governance": -0.4
+        },
+        "breakthrough": {
+          "performance": 1.2,
+          "orgTrust": 0.5,
+          "governance": 0.6,
+          "publicReputation": 0.3
+        }
+      },
+      "risk": {
+        "severityDueYears": {
+          "1": 2,
+          "2": 1,
+          "3": 0
+        },
+        "sanctionRestrictionYears": {
+          "cooperate": 2,
+          "remedy": 1
+        },
+        "levels": [
+          {
+            "max": 25,
+            "label": "低"
+          },
+          {
+            "max": 50,
+            "label": "中"
+          },
+          {
+            "max": 70,
+            "label": "高"
+          },
+          {
+            "max": 101,
+            "label": "极高"
+          }
+        ]
+      },
+      "ending": {
+        "overallWeights": {
+          "career": 0.3,
+          "publicValue": 0.3,
+          "personalLife": 0.2,
+          "healthIntegrity": 0.2
+        },
+        "disgraceCap": 40,
+        "majorFailureCap": 50,
+        "cleanIntegrity": 88,
+        "publicServiceGovernance": 62,
+        "publicServiceReputation": 75,
+        "balanceFamily": 72,
+        "balanceHealth": 65,
+        "balanceAvgScore": 60,
+        "stagnationYears": 12,
+        "careerScore": {
+          "base": 10,
+          "perRank": 9,
+          "perPromotion": 2.5,
+          "perExtraDomain": 3,
+          "perChain": 2,
+          "perYear": 0.4,
+          "maxYears": 35
+        }
+      }
+    }
+  },
+  "totals": {
+    "runs": 2475,
+    "byEndingTitle": {
+      "落马": 311,
+      "厅级退休": 1530,
+      "处级退休": 203,
+      "身心透支": 101,
+      "重大失职离任": 19,
+      "主动转身": 43,
+      "副部级退休": 225,
+      "正部级退休": 36,
+      "基层退休": 7
+    },
+    "byEndingReason": {
+      "disgrace": 311,
+      "retirement": 2001,
+      "health": 101,
+      "major_failure": 19,
+      "resignation": 43
+    },
+    "byFinalRank": {
+      "0": 34,
+      "1": 156,
+      "2": 129,
+      "3": 135,
+      "4": 212,
+      "5": 522,
+      "6": 1026,
+      "7": 225,
+      "8": 36
+    },
+    "earlyExits": 474,
+    "earlyExitRate": 0.19,
+    "avgYearsServed": 33.29,
+    "avgPromotions": 4.97,
+    "avgFinalAge": 57.31,
+    "avgScores": {
+      "career": 89.38,
+      "publicValue": 75.03,
+      "personalLife": 50.4,
+      "healthIntegrity": 79.47,
+      "overall": 72.74
+    },
+    "avgEventsResolved": 58.47,
+    "avgAchievements": 8.7,
+    "avgAnnualScore": 71.34,
+    "avgMaxAnnualScore": 78.33,
+    "avgMaxRecentAverage": 78.03,
+    "avgMaxFit": 55.92,
+    "bugs": {
+      "outOfBounds": 0,
+      "rankJump": 0,
+      "duplicateSettlement": 0,
+      "noLegalChoice": 0,
+      "actionErrors": 0,
+      "saveErrors": 0
+    }
+  },
+  "byDifficulty": {
+    "easy": {
+      "runs": 825,
+      "byEndingTitle": {
+        "落马": 107,
+        "厅级退休": 509,
+        "处级退休": 10,
+        "身心透支": 28,
+        "重大失职离任": 11,
+        "主动转身": 9,
+        "副部级退休": 130,
+        "正部级退休": 21
+      },
+      "byEndingReason": {
+        "disgrace": 107,
+        "retirement": 670,
+        "health": 28,
+        "major_failure": 11,
+        "resignation": 9
+      },
+      "byFinalRank": {
+        "0": 5,
+        "1": 45,
+        "2": 39,
+        "3": 35,
+        "4": 29,
+        "5": 91,
+        "6": 430,
+        "7": 130,
+        "8": 21
+      },
+      "earlyExits": 155,
+      "earlyExitRate": 0.19,
+      "avgYearsServed": 34.05,
+      "avgPromotions": 5.4,
+      "avgFinalAge": 58.07,
+      "avgScores": {
+        "career": 91.37,
+        "publicValue": 75.12,
+        "personalLife": 51.13,
+        "healthIntegrity": 78.47,
+        "overall": 72.89
+      },
+      "avgEventsResolved": 57.44,
+      "avgAchievements": 8.71,
+      "avgAnnualScore": 72.05,
+      "avgMaxAnnualScore": 78.93,
+      "avgMaxRecentAverage": 78.65,
+      "avgMaxFit": 57.73,
+      "bugs": {
+        "outOfBounds": 0,
+        "rankJump": 0,
+        "duplicateSettlement": 0,
+        "noLegalChoice": 0,
+        "actionErrors": 0,
+        "saveErrors": 0
+      }
+    },
+    "standard": {
+      "runs": 825,
+      "byEndingTitle": {
+        "落马": 108,
+        "身心透支": 27,
+        "厅级退休": 548,
+        "主动转身": 18,
+        "副部级退休": 65,
+        "处级退休": 45,
+        "正部级退休": 10,
+        "基层退休": 1,
+        "重大失职离任": 3
+      },
+      "byEndingReason": {
+        "disgrace": 108,
+        "health": 27,
+        "retirement": 669,
+        "resignation": 18,
+        "major_failure": 3
+      },
+      "byFinalRank": {
+        "0": 15,
+        "1": 46,
+        "2": 39,
+        "3": 40,
+        "4": 58,
+        "5": 180,
+        "6": 372,
+        "7": 65,
+        "8": 10
+      },
+      "earlyExits": 156,
+      "earlyExitRate": 0.19,
+      "avgYearsServed": 33.36,
+      "avgPromotions": 5.02,
+      "avgFinalAge": 57.38,
+      "avgScores": {
+        "career": 89.94,
+        "publicValue": 74.97,
+        "personalLife": 50.38,
+        "healthIntegrity": 79.31,
+        "overall": 72.89
+      },
+      "avgEventsResolved": 58.74,
+      "avgAchievements": 8.71,
+      "avgAnnualScore": 71.35,
+      "avgMaxAnnualScore": 78.33,
+      "avgMaxRecentAverage": 78.03,
+      "avgMaxFit": 55.72,
+      "bugs": {
+        "outOfBounds": 0,
+        "rankJump": 0,
+        "duplicateSettlement": 0,
+        "noLegalChoice": 0,
+        "actionErrors": 0,
+        "saveErrors": 0
+      }
+    },
+    "challenge": {
+      "runs": 825,
+      "byEndingTitle": {
+        "落马": 96,
+        "身心透支": 46,
+        "处级退休": 148,
+        "主动转身": 16,
+        "厅级退休": 473,
+        "副部级退休": 30,
+        "正部级退休": 5,
+        "重大失职离任": 5,
+        "基层退休": 6
+      },
+      "byEndingReason": {
+        "disgrace": 96,
+        "health": 46,
+        "retirement": 662,
+        "resignation": 16,
+        "major_failure": 5
+      },
+      "byFinalRank": {
+        "0": 14,
+        "1": 65,
+        "2": 51,
+        "3": 60,
+        "4": 125,
+        "5": 251,
+        "6": 224,
+        "7": 30,
+        "8": 5
+      },
+      "earlyExits": 163,
+      "earlyExitRate": 0.2,
+      "avgYearsServed": 32.47,
+      "avgPromotions": 4.48,
+      "avgFinalAge": 56.5,
+      "avgScores": {
+        "career": 86.84,
+        "publicValue": 75.02,
+        "personalLife": 49.68,
+        "healthIntegrity": 80.62,
+        "overall": 72.45
+      },
+      "avgEventsResolved": 59.24,
+      "avgAchievements": 8.67,
+      "avgAnnualScore": 70.63,
+      "avgMaxAnnualScore": 77.73,
+      "avgMaxRecentAverage": 77.41,
+      "avgMaxFit": 54.3,
+      "bugs": {
+        "outOfBounds": 0,
+        "rankJump": 0,
+        "duplicateSettlement": 0,
+        "noLegalChoice": 0,
+        "actionErrors": 0,
+        "saveErrors": 0
+      }
+    }
+  },
+  "byPreset": {
+    "grassroots": {
+      "runs": 495,
+      "byEndingTitle": {
+        "落马": 64,
+        "厅级退休": 317,
+        "处级退休": 32,
+        "身心透支": 14,
+        "重大失职离任": 1,
+        "主动转身": 12,
+        "副部级退休": 47,
+        "正部级退休": 8
+      },
+      "byEndingReason": {
+        "disgrace": 64,
+        "retirement": 404,
+        "health": 14,
+        "major_failure": 1,
+        "resignation": 12
+      },
+      "byFinalRank": {
+        "0": 8,
+        "1": 26,
+        "2": 28,
+        "3": 23,
+        "4": 35,
+        "5": 105,
+        "6": 215,
+        "7": 47,
+        "8": 8
+      },
+      "earlyExits": 91,
+      "earlyExitRate": 0.18,
+      "avgYearsServed": 34.57,
+      "avgPromotions": 5.05,
+      "avgFinalAge": 57.4,
+      "avgScores": {
+        "career": 89.8,
+        "publicValue": 75.44,
+        "personalLife": 50.04,
+        "healthIntegrity": 79.57,
+        "overall": 73.06
+      },
+      "avgEventsResolved": 60.69,
+      "avgAchievements": 9.2,
+      "avgAnnualScore": 71.78,
+      "avgMaxAnnualScore": 78.74,
+      "avgMaxRecentAverage": 78.46,
+      "avgMaxFit": 57.44,
+      "bugs": {
+        "outOfBounds": 0,
+        "rankJump": 0,
+        "duplicateSettlement": 0,
+        "noLegalChoice": 0,
+        "actionErrors": 0,
+        "saveErrors": 0
+      }
+    },
+    "scholar": {
+      "runs": 495,
+      "byEndingTitle": {
+        "主动转身": 6,
+        "落马": 63,
+        "身心透支": 20,
+        "重大失职离任": 6,
+        "厅级退休": 308,
+        "处级退休": 48,
+        "副部级退休": 37,
+        "正部级退休": 5,
+        "基层退休": 2
+      },
+      "byEndingReason": {
+        "resignation": 6,
+        "disgrace": 63,
+        "health": 20,
+        "major_failure": 6,
+        "retirement": 400
+      },
+      "byFinalRank": {
+        "0": 8,
+        "1": 27,
+        "2": 25,
+        "3": 34,
+        "4": 49,
+        "5": 103,
+        "6": 207,
+        "7": 37,
+        "8": 5
+      },
+      "earlyExits": 95,
+      "earlyExitRate": 0.19,
+      "avgYearsServed": 32.56,
+      "avgPromotions": 4.91,
+      "avgFinalAge": 57.38,
+      "avgScores": {
+        "career": 89.54,
+        "publicValue": 75.07,
+        "personalLife": 49.93,
+        "healthIntegrity": 79.23,
+        "overall": 72.48
+      },
+      "avgEventsResolved": 57.69,
+      "avgAchievements": 8.2,
+      "avgAnnualScore": 70.99,
+      "avgMaxAnnualScore": 78.56,
+      "avgMaxRecentAverage": 78.24,
+      "avgMaxFit": 55.03,
+      "bugs": {
+        "outOfBounds": 0,
+        "rankJump": 0,
+        "duplicateSettlement": 0,
+        "noLegalChoice": 0,
+        "actionErrors": 0,
+        "saveErrors": 0
+      }
+    },
+    "coordinator": {
+      "runs": 495,
+      "byEndingTitle": {
+        "重大失职离任": 3,
+        "落马": 62,
+        "身心透支": 20,
+        "主动转身": 8,
+        "处级退休": 39,
+        "厅级退休": 308,
+        "副部级退休": 43,
+        "正部级退休": 9,
+        "基层退休": 3
+      },
+      "byEndingReason": {
+        "major_failure": 3,
+        "disgrace": 62,
+        "health": 20,
+        "resignation": 8,
+        "retirement": 402
+      },
+      "byFinalRank": {
+        "0": 7,
+        "1": 34,
+        "2": 27,
+        "3": 25,
+        "4": 35,
+        "5": 98,
+        "6": 217,
+        "7": 43,
+        "8": 9
+      },
+      "earlyExits": 93,
+      "earlyExitRate": 0.19,
+      "avgYearsServed": 33.58,
+      "avgPromotions": 4.99,
+      "avgFinalAge": 57.4,
+      "avgScores": {
+        "career": 89.11,
+        "publicValue": 74.79,
+        "personalLife": 50.37,
+        "healthIntegrity": 79.53,
+        "overall": 72.64
+      },
+      "avgEventsResolved": 58.87,
+      "avgAchievements": 8.64,
+      "avgAnnualScore": 71.54,
+      "avgMaxAnnualScore": 78.41,
+      "avgMaxRecentAverage": 78.12,
+      "avgMaxFit": 56.35,
+      "bugs": {
+        "outOfBounds": 0,
+        "rankJump": 0,
+        "duplicateSettlement": 0,
+        "noLegalChoice": 0,
+        "actionErrors": 0,
+        "saveErrors": 0
+      }
+    },
+    "technician": {
+      "runs": 495,
+      "byEndingTitle": {
+        "落马": 60,
+        "身心透支": 25,
+        "重大失职离任": 5,
+        "主动转身": 9,
+        "副部级退休": 43,
+        "厅级退休": 300,
+        "正部级退休": 9,
+        "处级退休": 43,
+        "基层退休": 1
+      },
+      "byEndingReason": {
+        "disgrace": 60,
+        "health": 25,
+        "major_failure": 5,
+        "resignation": 9,
+        "retirement": 396
+      },
+      "byFinalRank": {
+        "0": 5,
+        "1": 38,
+        "2": 24,
+        "3": 23,
+        "4": 50,
+        "5": 107,
+        "6": 196,
+        "7": 43,
+        "8": 9
+      },
+      "earlyExits": 99,
+      "earlyExitRate": 0.2,
+      "avgYearsServed": 32.36,
+      "avgPromotions": 4.93,
+      "avgFinalAge": 57.17,
+      "avgScores": {
+        "career": 89.1,
+        "publicValue": 75.57,
+        "personalLife": 50.86,
+        "healthIntegrity": 79.46,
+        "overall": 72.98
+      },
+      "avgEventsResolved": 57.14,
+      "avgAchievements": 9.19,
+      "avgAnnualScore": 71.35,
+      "avgMaxAnnualScore": 78.1,
+      "avgMaxRecentAverage": 77.79,
+      "avgMaxFit": 54.67,
+      "bugs": {
+        "outOfBounds": 0,
+        "rankJump": 0,
+        "duplicateSettlement": 0,
+        "noLegalChoice": 0,
+        "actionErrors": 0,
+        "saveErrors": 0
+      }
+    },
+    "economist": {
+      "runs": 495,
+      "byEndingTitle": {
+        "身心透支": 22,
+        "落马": 62,
+        "处级退休": 41,
+        "主动转身": 8,
+        "重大失职离任": 4,
+        "厅级退休": 297,
+        "副部级退休": 55,
+        "正部级退休": 5,
+        "基层退休": 1
+      },
+      "byEndingReason": {
+        "health": 22,
+        "disgrace": 62,
+        "retirement": 399,
+        "resignation": 8,
+        "major_failure": 4
+      },
+      "byFinalRank": {
+        "0": 6,
+        "1": 31,
+        "2": 25,
+        "3": 30,
+        "4": 43,
+        "5": 109,
+        "6": 191,
+        "7": 55,
+        "8": 5
+      },
+      "earlyExits": 96,
+      "earlyExitRate": 0.19,
+      "avgYearsServed": 33.4,
+      "avgPromotions": 4.97,
+      "avgFinalAge": 57.22,
+      "avgScores": {
+        "career": 89.36,
+        "publicValue": 74.29,
+        "personalLife": 50.79,
+        "healthIntegrity": 79.54,
+        "overall": 72.55
+      },
+      "avgEventsResolved": 57.97,
+      "avgAchievements": 8.26,
+      "avgAnnualScore": 71.07,
+      "avgMaxAnnualScore": 77.82,
+      "avgMaxRecentAverage": 77.53,
+      "avgMaxFit": 56.1,
+      "bugs": {
+        "outOfBounds": 0,
+        "rankJump": 0,
+        "duplicateSettlement": 0,
+        "noLegalChoice": 0,
+        "actionErrors": 0,
+        "saveErrors": 0
+      }
+    }
+  },
+  "byStrategy": {
+    "random": {
+      "runs": 495,
+      "byEndingTitle": {
+        "落马": 311,
+        "厅级退休": 10,
+        "处级退休": 9,
+        "身心透支": 101,
+        "重大失职离任": 19,
+        "主动转身": 43,
+        "基层退休": 2
+      },
+      "byEndingReason": {
+        "disgrace": 311,
+        "retirement": 21,
+        "health": 101,
+        "major_failure": 19,
+        "resignation": 43
+      },
+      "byFinalRank": {
+        "0": 34,
+        "1": 156,
+        "2": 124,
+        "3": 98,
+        "4": 55,
+        "5": 28
+      },
+      "earlyExits": 474,
+      "earlyExitRate": 0.96,
+      "avgYearsServed": 16.49,
+      "avgPromotions": 2.14,
+      "avgFinalAge": 39.79,
+      "avgScores": {
+        "career": 52.13,
+        "publicValue": 66.89,
+        "personalLife": 52.97,
+        "healthIntegrity": 72.34,
+        "overall": 47.97
+      },
+      "avgEventsResolved": 29.46,
+      "avgAchievements": 4.32,
+      "avgAnnualScore": 63.07,
+      "avgMaxAnnualScore": 67.16,
+      "avgMaxRecentAverage": 66.63,
+      "avgMaxFit": 47.68,
+      "bugs": {
+        "outOfBounds": 0,
+        "rankJump": 0,
+        "duplicateSettlement": 0,
+        "noLegalChoice": 0,
+        "actionErrors": 0,
+        "saveErrors": 0
+      }
+    },
+    "performance": {
+      "runs": 495,
+      "byEndingTitle": {
+        "副部级退休": 78,
+        "厅级退休": 366,
+        "正部级退休": 10,
+        "处级退休": 40,
+        "基层退休": 1
+      },
+      "byEndingReason": {
+        "retirement": 495
+      },
+      "byFinalRank": {
+        "2": 1,
+        "3": 6,
+        "4": 34,
+        "5": 107,
+        "6": 259,
+        "7": 78,
+        "8": 10
+      },
+      "earlyExits": 0,
+      "earlyExitRate": 0,
+      "avgYearsServed": 37.74,
+      "avgPromotions": 5.8,
+      "avgFinalAge": 61.94,
+      "avgScores": {
+        "career": 98.95,
+        "publicValue": 77.99,
+        "personalLife": 43.89,
+        "healthIntegrity": 71.7,
+        "overall": 76.21
+      },
+      "avgEventsResolved": 65.31,
+      "avgAchievements": 9.55,
+      "avgAnnualScore": 75.36,
+      "avgMaxAnnualScore": 81.82,
+      "avgMaxRecentAverage": 81.6,
+      "avgMaxFit": 57.99,
+      "bugs": {
+        "outOfBounds": 0,
+        "rankJump": 0,
+        "duplicateSettlement": 0,
+        "noLegalChoice": 0,
+        "actionErrors": 0,
+        "saveErrors": 0
+      }
+    },
+    "public": {
+      "runs": 495,
+      "byEndingTitle": {
+        "厅级退休": 362,
+        "正部级退休": 16,
+        "副部级退休": 71,
+        "处级退休": 46
+      },
+      "byEndingReason": {
+        "retirement": 495
+      },
+      "byFinalRank": {
+        "3": 9,
+        "4": 37,
+        "5": 108,
+        "6": 254,
+        "7": 71,
+        "8": 16
+      },
+      "earlyExits": 0,
+      "earlyExitRate": 0,
+      "avgYearsServed": 37.71,
+      "avgPromotions": 5.79,
+      "avgFinalAge": 61.91,
+      "avgScores": {
+        "career": 98.85,
+        "publicValue": 78.42,
+        "personalLife": 47.72,
+        "healthIntegrity": 80.83,
+        "overall": 78.9
+      },
+      "avgEventsResolved": 65.38,
+      "avgAchievements": 9.46,
+      "avgAnnualScore": 74.46,
+      "avgMaxAnnualScore": 82.27,
+      "avgMaxRecentAverage": 82.06,
+      "avgMaxFit": 59.83,
+      "bugs": {
+        "outOfBounds": 0,
+        "rankJump": 0,
+        "duplicateSettlement": 0,
+        "noLegalChoice": 0,
+        "actionErrors": 0,
+        "saveErrors": 0
+      }
+    },
+    "balanced": {
+      "runs": 495,
+      "byEndingTitle": {
+        "副部级退休": 53,
+        "厅级退休": 393,
+        "正部级退休": 10,
+        "处级退休": 37,
+        "基层退休": 2
+      },
+      "byEndingReason": {
+        "retirement": 495
+      },
+      "byFinalRank": {
+        "2": 2,
+        "3": 12,
+        "4": 25,
+        "5": 125,
+        "6": 268,
+        "7": 53,
+        "8": 10
+      },
+      "earlyExits": 0,
+      "earlyExitRate": 0,
+      "avgYearsServed": 37.52,
+      "avgPromotions": 5.71,
+      "avgFinalAge": 61.72,
+      "avgScores": {
+        "career": 98.81,
+        "publicValue": 76.68,
+        "personalLife": 48.76,
+        "healthIntegrity": 82.27,
+        "overall": 78.86
+      },
+      "avgEventsResolved": 65.41,
+      "avgAchievements": 9.68,
+      "avgAnnualScore": 73.02,
+      "avgMaxAnnualScore": 81.62,
+      "avgMaxRecentAverage": 81.34,
+      "avgMaxFit": 58.78,
+      "bugs": {
+        "outOfBounds": 0,
+        "rankJump": 0,
+        "duplicateSettlement": 0,
+        "noLegalChoice": 0,
+        "actionErrors": 0,
+        "saveErrors": 0
+      }
+    },
+    "recovery": {
+      "runs": 495,
+      "byEndingTitle": {
+        "副部级退休": 23,
+        "厅级退休": 399,
+        "处级退休": 71,
+        "基层退休": 2
+      },
+      "byEndingReason": {
+        "retirement": 495
+      },
+      "byFinalRank": {
+        "2": 2,
+        "3": 10,
+        "4": 61,
+        "5": 154,
+        "6": 245,
+        "7": 23
+      },
+      "earlyExits": 0,
+      "earlyExitRate": 0,
+      "avgYearsServed": 37.02,
+      "avgPromotions": 5.41,
+      "avgFinalAge": 61.22,
+      "avgScores": {
+        "career": 98.17,
+        "publicValue": 75.19,
+        "personalLife": 58.65,
+        "healthIntegrity": 90.2,
+        "overall": 81.79
+      },
+      "avgEventsResolved": 66.81,
+      "avgAchievements": 10.47,
+      "avgAnnualScore": 70.81,
+      "avgMaxAnnualScore": 78.77,
+      "avgMaxRecentAverage": 78.51,
+      "avgMaxFit": 55.31,
+      "bugs": {
+        "outOfBounds": 0,
+        "rankJump": 0,
+        "duplicateSettlement": 0,
+        "noLegalChoice": 0,
+        "actionErrors": 0,
+        "saveErrors": 0
+      }
+    }
+  },
+  "byTimeMode": {
+    "standard": {
+      "runs": 2250,
+      "byEndingTitle": {
+        "落马": 286,
+        "厅级退休": 1379,
+        "处级退休": 171,
+        "身心透支": 94,
+        "重大失职离任": 18,
+        "主动转身": 39,
+        "副部级退休": 221,
+        "正部级退休": 36,
+        "基层退休": 6
+      },
+      "byEndingReason": {
+        "disgrace": 286,
+        "retirement": 1813,
+        "health": 94,
+        "major_failure": 18,
+        "resignation": 39
+      },
+      "byFinalRank": {
+        "0": 34,
+        "1": 145,
+        "2": 121,
+        "3": 117,
+        "4": 184,
+        "5": 447,
+        "6": 945,
+        "7": 221,
+        "8": 36
+      },
+      "earlyExits": 437,
+      "earlyExitRate": 0.19,
+      "avgYearsServed": 33.23,
+      "avgPromotions": 4.98,
+      "avgFinalAge": 57.25,
+      "avgScores": {
+        "career": 89.32,
+        "publicValue": 75.22,
+        "personalLife": 50.56,
+        "healthIntegrity": 79.6,
+        "overall": 72.84
+      },
+      "avgEventsResolved": 60.94,
+      "avgAchievements": 8.73,
+      "avgAnnualScore": 71.53,
+      "avgMaxAnnualScore": 78.58,
+      "avgMaxRecentAverage": 78.28,
+      "avgMaxFit": 56.12,
+      "bugs": {
+        "outOfBounds": 0,
+        "rankJump": 0,
+        "duplicateSettlement": 0,
+        "noLegalChoice": 0,
+        "actionErrors": 0,
+        "saveErrors": 0
+      }
+    },
+    "quick": {
+      "runs": 225,
+      "byEndingTitle": {
+        "主动转身": 4,
+        "厅级退休": 151,
+        "落马": 25,
+        "副部级退休": 4,
+        "处级退休": 32,
+        "身心透支": 7,
+        "重大失职离任": 1,
+        "基层退休": 1
+      },
+      "byEndingReason": {
+        "resignation": 4,
+        "retirement": 188,
+        "disgrace": 25,
+        "health": 7,
+        "major_failure": 1
+      },
+      "byFinalRank": {
+        "1": 11,
+        "2": 8,
+        "3": 18,
+        "4": 28,
+        "5": 75,
+        "6": 81,
+        "7": 4
+      },
+      "earlyExits": 37,
+      "earlyExitRate": 0.16,
+      "avgYearsServed": 33.93,
+      "avgPromotions": 4.81,
+      "avgFinalAge": 57.98,
+      "avgScores": {
+        "career": 90,
+        "publicValue": 73.14,
+        "personalLife": 48.72,
+        "healthIntegrity": 78.11,
+        "overall": 71.77
+      },
+      "avgEventsResolved": 33.81,
+      "avgAchievements": 8.4,
+      "avgAnnualScore": 69.47,
+      "avgMaxAnnualScore": 75.78,
+      "avgMaxRecentAverage": 75.52,
+      "avgMaxFit": 53.94,
+      "bugs": {
+        "outOfBounds": 0,
+        "rankJump": 0,
+        "duplicateSettlement": 0,
+        "noLegalChoice": 0,
+        "actionErrors": 0,
+        "saveErrors": 0
+      }
+    }
+  },
+  "calibration": {
+    "standardPerformanceRuns": 150,
+    "standardPerformanceMinisterRetirements": 2,
+    "standardPerformanceMinisterRetirementRate": 0.0133,
+    "standardRandomHighRankRate": 0,
+    "standardBalancedHighRankRate": 0.14,
+    "note": "正部级退休率目标区间为 1%–5%（初始调参目标，非强制统计事实）；高层级结局在随机/均衡策略下应稀有。"
+  },
+  "eventCoverage": {
+    "uniqueEventsTriggered": 88,
+    "totalEvents": 88,
+    "coverageRate": 1,
+    "byCategory": {
+      "grassroots": {
+        "label": "基层治理与群众诉求",
+        "uniqueTriggered": 13,
+        "total": 13
+      },
+      "economy": {
+        "label": "经济发展与财政",
+        "uniqueTriggered": 16,
+        "total": 16
+      },
+      "public": {
+        "label": "公共服务与城乡建设",
+        "uniqueTriggered": 13,
+        "total": 13
+      },
+      "team": {
+        "label": "团队协作与组织发展",
+        "uniqueTriggered": 13,
+        "total": 13
+      },
+      "ethics": {
+        "label": "职业道德与问责风险",
+        "uniqueTriggered": 11,
+        "total": 11
+      },
+      "emergency": {
+        "label": "应急与重大外部冲击",
+        "uniqueTriggered": 9,
+        "total": 9
+      },
+      "personal": {
+        "label": "个人生活与健康",
+        "uniqueTriggered": 9,
+        "total": 9
+      },
+      "special": {
+        "label": "特殊发展与时代变化",
+        "uniqueTriggered": 4,
+        "total": 4
+      }
+    },
+    "events": [
+      {
+        "id": "gr_01",
+        "title": "老旧小区的第一张诉求单",
+        "category": "grassroots",
+        "categoryLabel": "基层治理与群众诉求",
+        "stage": 0,
+        "runsTriggered": 2245,
+        "isChainNode": true,
+        "chainId": "chain_community"
+      },
+      {
+        "id": "gr_02",
+        "title": "共建方案卡在“谁出钱”",
+        "category": "grassroots",
+        "categoryLabel": "基层治理与群众诉求",
+        "stage": 0,
+        "runsTriggered": 2230,
+        "isChainNode": true,
+        "chainId": "chain_community"
+      },
+      {
+        "id": "gr_03",
+        "title": "改造之后，谁来管",
+        "category": "grassroots",
+        "categoryLabel": "基层治理与群众诉求",
+        "stage": 0,
+        "runsTriggered": 2212,
+        "isChainNode": true,
+        "chainId": "chain_community"
+      },
+      {
+        "id": "gr_04",
+        "title": "活动室里的两张清单",
+        "category": "grassroots",
+        "categoryLabel": "基层治理与群众诉求",
+        "stage": 0,
+        "runsTriggered": 259,
+        "isChainNode": false
+      },
+      {
+        "id": "gr_05",
+        "title": "加装电梯的一楼与六楼",
+        "category": "grassroots",
+        "categoryLabel": "基层治理与群众诉求",
+        "stage": 0,
+        "runsTriggered": 578,
+        "isChainNode": false
+      },
+      {
+        "id": "gr_06",
+        "title": "救助名单上的空白",
+        "category": "grassroots",
+        "categoryLabel": "基层治理与群众诉求",
+        "stage": 0,
+        "runsTriggered": 254,
+        "isChainNode": false
+      },
+      {
+        "id": "gr_07",
+        "title": "被安排好的调研路线",
+        "category": "grassroots",
+        "categoryLabel": "基层治理与群众诉求",
+        "stage": 0,
+        "runsTriggered": 1448,
+        "isChainNode": false
+      },
+      {
+        "id": "gr_08",
+        "title": "网格员的离职申请",
+        "category": "grassroots",
+        "categoryLabel": "基层治理与群众诉求",
+        "stage": 1,
+        "runsTriggered": 459,
+        "isChainNode": false
+      },
+      {
+        "id": "gr_09",
+        "title": "征地补偿款到账之前",
+        "category": "grassroots",
+        "categoryLabel": "基层治理与群众诉求",
+        "stage": 1,
+        "runsTriggered": 887,
+        "isChainNode": false
+      },
+      {
+        "id": "gr_10",
+        "title": "夜市摊贩的去与留",
+        "category": "grassroots",
+        "categoryLabel": "基层治理与群众诉求",
+        "stage": 0,
+        "runsTriggered": 660,
+        "isChainNode": false
+      },
+      {
+        "id": "gr_11",
+        "title": "村里的水龙头",
+        "category": "grassroots",
+        "categoryLabel": "基层治理与群众诉求",
+        "stage": 0,
+        "runsTriggered": 706,
+        "isChainNode": false
+      },
+      {
+        "id": "gr_12",
+        "title": "台账少了，事情就少了吗",
+        "category": "grassroots",
+        "categoryLabel": "基层治理与群众诉求",
+        "stage": 1,
+        "runsTriggered": 678,
+        "isChainNode": false
+      },
+      {
+        "id": "gr_13",
+        "title": "县医院里的长队",
+        "category": "grassroots",
+        "categoryLabel": "基层治理与群众诉求",
+        "stage": 2,
+        "runsTriggered": 982,
+        "isChainNode": false
+      },
+      {
+        "id": "ec_01",
+        "title": "产业园项目的去留",
+        "category": "economy",
+        "categoryLabel": "经济发展与财政",
+        "stage": 0,
+        "runsTriggered": 2266,
+        "isChainNode": true,
+        "chainId": "chain_industry"
+      },
+      {
+        "id": "ec_02",
+        "title": "工地上的招商承诺",
+        "category": "economy",
+        "categoryLabel": "经济发展与财政",
+        "stage": 0,
+        "runsTriggered": 2255,
+        "isChainNode": true,
+        "chainId": "chain_industry"
+      },
+      {
+        "id": "ec_03",
+        "title": "园区的第一份成绩单",
+        "category": "economy",
+        "categoryLabel": "经济发展与财政",
+        "stage": 0,
+        "runsTriggered": 2228,
+        "isChainNode": true,
+        "chainId": "chain_industry"
+      },
+      {
+        "id": "ec_04",
+        "title": "财政预警线",
+        "category": "economy",
+        "categoryLabel": "经济发展与财政",
+        "stage": 1,
+        "runsTriggered": 2107,
+        "isChainNode": true,
+        "chainId": "chain_fiscal"
+      },
+      {
+        "id": "ec_05",
+        "title": "预算盘子里的三张纸条",
+        "category": "economy",
+        "categoryLabel": "经济发展与财政",
+        "stage": 0,
+        "runsTriggered": 2058,
+        "isChainNode": true,
+        "chainId": "chain_fiscal"
+      },
+      {
+        "id": "ec_06",
+        "title": "化债的最后一公里",
+        "category": "economy",
+        "categoryLabel": "经济发展与财政",
+        "stage": 0,
+        "runsTriggered": 2037,
+        "isChainNode": true,
+        "chainId": "chain_fiscal"
+      },
+      {
+        "id": "ec_07",
+        "title": "招商引资的季度排名",
+        "category": "economy",
+        "categoryLabel": "经济发展与财政",
+        "stage": 0,
+        "runsTriggered": 899,
+        "isChainNode": false
+      },
+      {
+        "id": "ec_08",
+        "title": "小微企业的贷款难",
+        "category": "economy",
+        "categoryLabel": "经济发展与财政",
+        "stage": 0,
+        "runsTriggered": 1046,
+        "isChainNode": false
+      },
+      {
+        "id": "ec_09",
+        "title": "空置的标准厂房",
+        "category": "economy",
+        "categoryLabel": "经济发展与财政",
+        "stage": 1,
+        "runsTriggered": 898,
+        "isChainNode": false
+      },
+      {
+        "id": "ec_10",
+        "title": "土地出让与产业选择",
+        "category": "economy",
+        "categoryLabel": "经济发展与财政",
+        "stage": 2,
+        "runsTriggered": 1065,
+        "isChainNode": false
+      },
+      {
+        "id": "ec_11",
+        "title": "培训补贴的“水分”",
+        "category": "economy",
+        "categoryLabel": "经济发展与财政",
+        "stage": 1,
+        "runsTriggered": 1209,
+        "isChainNode": false
+      },
+      {
+        "id": "ec_12",
+        "title": "老国企的改革与安置",
+        "category": "economy",
+        "categoryLabel": "经济发展与财政",
+        "stage": 3,
+        "runsTriggered": 1310,
+        "isChainNode": false
+      },
+      {
+        "id": "ec_13",
+        "title": "债务展期电话",
+        "category": "economy",
+        "categoryLabel": "经济发展与财政",
+        "stage": 3,
+        "runsTriggered": 1604,
+        "isChainNode": false
+      },
+      {
+        "id": "ec_14",
+        "title": "省级产业规划的两条路线",
+        "category": "economy",
+        "categoryLabel": "经济发展与财政",
+        "stage": 5,
+        "runsTriggered": 1348,
+        "isChainNode": false
+      },
+      {
+        "id": "ec_15",
+        "title": "跨区域的税收竞争",
+        "category": "economy",
+        "categoryLabel": "经济发展与财政",
+        "stage": 4,
+        "runsTriggered": 1561,
+        "isChainNode": false
+      },
+      {
+        "id": "ec_16",
+        "title": "下行周期里的选择",
+        "category": "economy",
+        "categoryLabel": "经济发展与财政",
+        "stage": 7,
+        "runsTriggered": 261,
+        "isChainNode": false
+      },
+      {
+        "id": "pc_01",
+        "title": "河流上游的那股味道",
+        "category": "public",
+        "categoryLabel": "公共服务与城乡建设",
+        "stage": 1,
+        "runsTriggered": 2091,
+        "isChainNode": true,
+        "chainId": "chain_environment"
+      },
+      {
+        "id": "pc_02",
+        "title": "达标排放之后",
+        "category": "public",
+        "categoryLabel": "公共服务与城乡建设",
+        "stage": 0,
+        "runsTriggered": 2069,
+        "isChainNode": true,
+        "chainId": "chain_environment"
+      },
+      {
+        "id": "pc_03",
+        "title": "一条河的长期账本",
+        "category": "public",
+        "categoryLabel": "公共服务与城乡建设",
+        "stage": 0,
+        "runsTriggered": 2037,
+        "isChainNode": true,
+        "chainId": "chain_environment"
+      },
+      {
+        "id": "pc_04",
+        "title": "新城区缺一所学校",
+        "category": "public",
+        "categoryLabel": "公共服务与城乡建设",
+        "stage": 0,
+        "runsTriggered": 923,
+        "isChainNode": false
+      },
+      {
+        "id": "pc_05",
+        "title": "公交线路改线之后",
+        "category": "public",
+        "categoryLabel": "公共服务与城乡建设",
+        "stage": 0,
+        "runsTriggered": 816,
+        "isChainNode": false
+      },
+      {
+        "id": "pc_06",
+        "title": "医院排队与分级诊疗",
+        "category": "public",
+        "categoryLabel": "公共服务与城乡建设",
+        "stage": 1,
+        "runsTriggered": 729,
+        "isChainNode": false
+      },
+      {
+        "id": "pc_07",
+        "title": "保障房名单上的争议",
+        "category": "public",
+        "categoryLabel": "公共服务与城乡建设",
+        "stage": 1,
+        "runsTriggered": 908,
+        "isChainNode": false
+      },
+      {
+        "id": "pc_08",
+        "title": "城市更新与老市场",
+        "category": "public",
+        "categoryLabel": "公共服务与城乡建设",
+        "stage": 2,
+        "runsTriggered": 1367,
+        "isChainNode": false
+      },
+      {
+        "id": "pc_09",
+        "title": "通村公路的最后两公里",
+        "category": "public",
+        "categoryLabel": "公共服务与城乡建设",
+        "stage": 0,
+        "runsTriggered": 545,
+        "isChainNode": false
+      },
+      {
+        "id": "pc_10",
+        "title": "污水处理厂选址",
+        "category": "public",
+        "categoryLabel": "公共服务与城乡建设",
+        "stage": 1,
+        "runsTriggered": 1324,
+        "isChainNode": false
+      },
+      {
+        "id": "pc_11",
+        "title": "养老服务中心的运营账",
+        "category": "public",
+        "categoryLabel": "公共服务与城乡建设",
+        "stage": 2,
+        "runsTriggered": 1384,
+        "isChainNode": false
+      },
+      {
+        "id": "pc_12",
+        "title": "一场雨后的城市内涝",
+        "category": "public",
+        "categoryLabel": "公共服务与城乡建设",
+        "stage": 2,
+        "runsTriggered": 1554,
+        "isChainNode": false
+      },
+      {
+        "id": "pc_13",
+        "title": "省级公共服务的均等化",
+        "category": "public",
+        "categoryLabel": "公共服务与城乡建设",
+        "stage": 7,
+        "runsTriggered": 237,
+        "isChainNode": false
+      },
+      {
+        "id": "tm_01",
+        "title": "带教第一个年轻人",
+        "category": "team",
+        "categoryLabel": "团队协作与组织发展",
+        "stage": 0,
+        "runsTriggered": 2238,
+        "isChainNode": true,
+        "chainId": "chain_growth"
+      },
+      {
+        "id": "tm_02",
+        "title": "团队里的两种声音",
+        "category": "team",
+        "categoryLabel": "团队协作与组织发展",
+        "stage": 0,
+        "runsTriggered": 2222,
+        "isChainNode": true,
+        "chainId": "chain_growth"
+      },
+      {
+        "id": "tm_03",
+        "title": "梯队名单上的空白",
+        "category": "team",
+        "categoryLabel": "团队协作与组织发展",
+        "stage": 0,
+        "runsTriggered": 2209,
+        "isChainNode": true,
+        "chainId": "chain_growth"
+      },
+      {
+        "id": "tm_04",
+        "title": "年轻干部被压担子",
+        "category": "team",
+        "categoryLabel": "团队协作与组织发展",
+        "stage": 0,
+        "runsTriggered": 1329,
+        "isChainNode": false
+      },
+      {
+        "id": "tm_05",
+        "title": "跨部门推诿",
+        "category": "team",
+        "categoryLabel": "团队协作与组织发展",
+        "stage": 0,
+        "runsTriggered": 1320,
+        "isChainNode": false
+      },
+      {
+        "id": "tm_06",
+        "title": "工作失误与复盘",
+        "category": "team",
+        "categoryLabel": "团队协作与组织发展",
+        "stage": 0,
+        "runsTriggered": 1314,
+        "isChainNode": false
+      },
+      {
+        "id": "tm_07",
+        "title": "同事请托与边界",
+        "category": "team",
+        "categoryLabel": "团队协作与组织发展",
+        "stage": 1,
+        "runsTriggered": 1551,
+        "isChainNode": false
+      },
+      {
+        "id": "tm_08",
+        "title": "团队骨干被挖走",
+        "category": "team",
+        "categoryLabel": "团队协作与组织发展",
+        "stage": 2,
+        "runsTriggered": 1347,
+        "isChainNode": false
+      },
+      {
+        "id": "tm_09",
+        "title": "民主生活会上的批评",
+        "category": "team",
+        "categoryLabel": "团队协作与组织发展",
+        "stage": 1,
+        "runsTriggered": 1441,
+        "isChainNode": false
+      },
+      {
+        "id": "tm_10",
+        "title": "绩效分配的矛盾",
+        "category": "team",
+        "categoryLabel": "团队协作与组织发展",
+        "stage": 2,
+        "runsTriggered": 1696,
+        "isChainNode": false
+      },
+      {
+        "id": "tm_11",
+        "title": "选人用人程序",
+        "category": "team",
+        "categoryLabel": "团队协作与组织发展",
+        "stage": 3,
+        "runsTriggered": 1891,
+        "isChainNode": false
+      },
+      {
+        "id": "tm_12",
+        "title": "跨区域干部交流",
+        "category": "team",
+        "categoryLabel": "团队协作与组织发展",
+        "stage": 3,
+        "runsTriggered": 1895,
+        "isChainNode": false
+      },
+      {
+        "id": "tm_13",
+        "title": "高层班子意见分歧",
+        "category": "team",
+        "categoryLabel": "团队协作与组织发展",
+        "stage": 5,
+        "runsTriggered": 1598,
+        "isChainNode": false
+      },
+      {
+        "id": "et_01",
+        "title": "第一份廉洁提醒",
+        "category": "ethics",
+        "categoryLabel": "职业道德与问责风险",
+        "stage": 0,
+        "runsTriggered": 2475,
+        "isChainNode": false
+      },
+      {
+        "id": "et_02",
+        "title": "合作单位存在利益冲突",
+        "category": "ethics",
+        "categoryLabel": "职业道德与问责风险",
+        "stage": 0,
+        "runsTriggered": 1801,
+        "isChainNode": false
+      },
+      {
+        "id": "et_03",
+        "title": "供应商的宴请",
+        "category": "ethics",
+        "categoryLabel": "职业道德与问责风险",
+        "stage": 0,
+        "runsTriggered": 1711,
+        "isChainNode": false
+      },
+      {
+        "id": "et_04",
+        "title": "亲属经商与项目",
+        "category": "ethics",
+        "categoryLabel": "职业道德与问责风险",
+        "stage": 1,
+        "runsTriggered": 1840,
+        "isChainNode": false
+      },
+      {
+        "id": "et_05",
+        "title": "项目验收签字",
+        "category": "ethics",
+        "categoryLabel": "职业道德与问责风险",
+        "stage": 1,
+        "runsTriggered": 1842,
+        "isChainNode": false
+      },
+      {
+        "id": "et_06",
+        "title": "统计数据的修饰",
+        "category": "ethics",
+        "categoryLabel": "职业道德与问责风险",
+        "stage": 1,
+        "runsTriggered": 1517,
+        "isChainNode": false
+      },
+      {
+        "id": "et_07",
+        "title": "举报信与核查",
+        "category": "ethics",
+        "categoryLabel": "职业道德与问责风险",
+        "stage": 2,
+        "runsTriggered": 1983,
+        "isChainNode": false
+      },
+      {
+        "id": "et_08",
+        "title": "选人用人打招呼",
+        "category": "ethics",
+        "categoryLabel": "职业道德与问责风险",
+        "stage": 3,
+        "runsTriggered": 1892,
+        "isChainNode": false
+      },
+      {
+        "id": "et_09",
+        "title": "大额财物的诱惑",
+        "category": "ethics",
+        "categoryLabel": "职业道德与问责风险",
+        "stage": 3,
+        "runsTriggered": 1909,
+        "isChainNode": false
+      },
+      {
+        "id": "et_10",
+        "title": "审计发现的问题",
+        "category": "ethics",
+        "categoryLabel": "职业道德与问责风险",
+        "stage": 3,
+        "runsTriggered": 1900,
+        "isChainNode": false
+      },
+      {
+        "id": "et_11",
+        "title": "重大事故的责任认定",
+        "category": "ethics",
+        "categoryLabel": "职业道德与问责风险",
+        "stage": 4,
+        "runsTriggered": 1801,
+        "isChainNode": false
+      },
+      {
+        "id": "em_01",
+        "title": "汛前的最后一轮排查",
+        "category": "emergency",
+        "categoryLabel": "应急与重大外部冲击",
+        "stage": 0,
+        "runsTriggered": 2252,
+        "isChainNode": true,
+        "chainId": "chain_crisis"
+      },
+      {
+        "id": "em_02",
+        "title": "洪峰到达前的十二小时",
+        "category": "emergency",
+        "categoryLabel": "应急与重大外部冲击",
+        "stage": 0,
+        "runsTriggered": 2234,
+        "isChainNode": true,
+        "chainId": "chain_crisis"
+      },
+      {
+        "id": "em_03",
+        "title": "洪水退去之后",
+        "category": "emergency",
+        "categoryLabel": "应急与重大外部冲击",
+        "stage": 0,
+        "runsTriggered": 2173,
+        "isChainNode": true,
+        "chainId": "chain_crisis"
+      },
+      {
+        "id": "em_04",
+        "title": "突发公共卫生事件",
+        "category": "emergency",
+        "categoryLabel": "应急与重大外部冲击",
+        "stage": 0,
+        "runsTriggered": 2007,
+        "isChainNode": false
+      },
+      {
+        "id": "em_05",
+        "title": "一段视频引发的舆情",
+        "category": "emergency",
+        "categoryLabel": "应急与重大外部冲击",
+        "stage": 1,
+        "runsTriggered": 1836,
+        "isChainNode": false
+      },
+      {
+        "id": "em_06",
+        "title": "重大活动安保",
+        "category": "emergency",
+        "categoryLabel": "应急与重大外部冲击",
+        "stage": 1,
+        "runsTriggered": 1447,
+        "isChainNode": false
+      },
+      {
+        "id": "em_07",
+        "title": "极端天气应对",
+        "category": "emergency",
+        "categoryLabel": "应急与重大外部冲击",
+        "stage": 2,
+        "runsTriggered": 1986,
+        "isChainNode": false
+      },
+      {
+        "id": "em_08",
+        "title": "重大工程项目事故",
+        "category": "emergency",
+        "categoryLabel": "应急与重大外部冲击",
+        "stage": 3,
+        "runsTriggered": 1894,
+        "isChainNode": false
+      },
+      {
+        "id": "em_09",
+        "title": "跨区域洪涝协调",
+        "category": "emergency",
+        "categoryLabel": "应急与重大外部冲击",
+        "stage": 5,
+        "runsTriggered": 1574,
+        "isChainNode": false
+      },
+      {
+        "id": "pl_01",
+        "title": "体检报告上的箭头",
+        "category": "personal",
+        "categoryLabel": "个人生活与健康",
+        "stage": 0,
+        "runsTriggered": 2205,
+        "isChainNode": true,
+        "chainId": "chain_health"
+      },
+      {
+        "id": "pl_02",
+        "title": "体检之后的复查",
+        "category": "personal",
+        "categoryLabel": "个人生活与健康",
+        "stage": 0,
+        "runsTriggered": 2173,
+        "isChainNode": true,
+        "chainId": "chain_health"
+      },
+      {
+        "id": "pl_03",
+        "title": "长期透支的账单",
+        "category": "personal",
+        "categoryLabel": "个人生活与健康",
+        "stage": 0,
+        "runsTriggered": 2128,
+        "isChainNode": true,
+        "chainId": "chain_health"
+      },
+      {
+        "id": "pl_04",
+        "title": "异地任职与家庭",
+        "category": "personal",
+        "categoryLabel": "个人生活与健康",
+        "stage": 1,
+        "runsTriggered": 1852,
+        "isChainNode": false
+      },
+      {
+        "id": "pl_05",
+        "title": "父母生病",
+        "category": "personal",
+        "categoryLabel": "个人生活与健康",
+        "stage": 1,
+        "runsTriggered": 2063,
+        "isChainNode": false
+      },
+      {
+        "id": "pl_06",
+        "title": "子女教育选择",
+        "category": "personal",
+        "categoryLabel": "个人生活与健康",
+        "stage": 2,
+        "runsTriggered": 1949,
+        "isChainNode": false
+      },
+      {
+        "id": "pl_07",
+        "title": "职业倦怠",
+        "category": "personal",
+        "categoryLabel": "个人生活与健康",
+        "stage": 2,
+        "runsTriggered": 1996,
+        "isChainNode": false
+      },
+      {
+        "id": "pl_08",
+        "title": "住房与财务压力",
+        "category": "personal",
+        "categoryLabel": "个人生活与健康",
+        "stage": 0,
+        "runsTriggered": 1653,
+        "isChainNode": false
+      },
+      {
+        "id": "pl_09",
+        "title": "退休前的最后几年",
+        "category": "personal",
+        "categoryLabel": "个人生活与健康",
+        "stage": 6,
+        "runsTriggered": 1228,
+        "isChainNode": false
+      },
+      {
+        "id": "sp_01",
+        "title": "数字治理的试点",
+        "category": "special",
+        "categoryLabel": "特殊发展与时代变化",
+        "stage": 2,
+        "runsTriggered": 2102,
+        "isChainNode": true,
+        "chainId": "chain_reform"
+      },
+      {
+        "id": "sp_02",
+        "title": "数据共享的墙",
+        "category": "special",
+        "categoryLabel": "特殊发展与时代变化",
+        "stage": 0,
+        "runsTriggered": 2081,
+        "isChainNode": true,
+        "chainId": "chain_reform"
+      },
+      {
+        "id": "sp_03",
+        "title": "改革评估与推广",
+        "category": "special",
+        "categoryLabel": "特殊发展与时代变化",
+        "stage": 0,
+        "runsTriggered": 2046,
+        "isChainNode": true,
+        "chainId": "chain_reform"
+      },
+      {
+        "id": "sp_04",
+        "title": "时代变化与区域战略",
+        "category": "special",
+        "categoryLabel": "特殊发展与时代变化",
+        "stage": 5,
+        "runsTriggered": 1595,
+        "isChainNode": false
+      }
+    ],
+    "chains": [
+      {
+        "id": "chain_industry",
+        "label": "产业项目全生命周期",
+        "runsStarted": 2266,
+        "runsCompleted": 2228,
+        "completionRate": 0.9002
+      },
+      {
+        "id": "chain_fiscal",
+        "label": "地方财政压力",
+        "runsStarted": 2107,
+        "runsCompleted": 2037,
+        "completionRate": 0.823
+      },
+      {
+        "id": "chain_community",
+        "label": "社区治理改善",
+        "runsStarted": 2245,
+        "runsCompleted": 2212,
+        "completionRate": 0.8937
+      },
+      {
+        "id": "chain_environment",
+        "label": "长期环境治理",
+        "runsStarted": 2091,
+        "runsCompleted": 2037,
+        "completionRate": 0.823
+      },
+      {
+        "id": "chain_growth",
+        "label": "干部成长与团队管理",
+        "runsStarted": 2238,
+        "runsCompleted": 2209,
+        "completionRate": 0.8925
+      },
+      {
+        "id": "chain_crisis",
+        "label": "防汛应急",
+        "runsStarted": 2252,
+        "runsCompleted": 2173,
+        "completionRate": 0.878
+      },
+      {
+        "id": "chain_health",
+        "label": "身心调适",
+        "runsStarted": 2205,
+        "runsCompleted": 2128,
+        "completionRate": 0.8598
+      },
+      {
+        "id": "chain_reform",
+        "label": "治理改革",
+        "runsStarted": 2102,
+        "runsCompleted": 2046,
+        "completionRate": 0.8267
+      }
+    ]
+  },
+  "achievements": {
+    "unlockedByRuns": {
+      "first_promotion": 2441,
+      "cross_domain": 2354,
+      "chain_master": 2330,
+      "crisis_solver": 2296,
+      "reform_architect": 2046,
+      "clean_record": 2044,
+      "long_service": 2040,
+      "integrity_star": 1994,
+      "department_retire": 1952,
+      "grassroots_ten": 1131,
+      "health_guard": 667,
+      "comeback": 155,
+      "minister_retire": 36,
+      "public_voice": 32,
+      "finance_steady": 5
+    },
+    "uniqueAchievementsUnlocked": 15
+  },
+  "bugs": {
+    "outOfBounds": 0,
+    "rankJump": 0,
+    "duplicateSettlement": 0,
+    "noLegalChoice": 0,
+    "actionErrors": 0,
+    "saveErrors": 0,
+    "samples": []
+  },
+  "sampleRuns": [
+    {
+      "seed": "S-egraran-01",
+      "difficulty": "easy",
+      "presetId": "grassroots",
+      "presetName": "基层实干型",
+      "strategy": "random",
+      "timeMode": "standard",
+      "endingTitle": "落马",
+      "endingReason": "disgrace",
+      "finalRank": 1,
+      "finalRankName": "副科级",
+      "age": 30,
+      "yearsServed": 8,
+      "promotions": 1,
+      "scores": {
+        "career": 28.7,
+        "publicValue": 64,
+        "personalLife": 60.5,
+        "healthIntegrity": 77.4,
+        "overall": 40
+      },
+      "achievements": [
+        "first_promotion"
+      ],
+      "triggeredEventIds": [
+        "et_01",
+        "pl_08",
+        "gr_01",
+        "tm_04",
+        "gr_02",
+        "tm_01",
+        "gr_03",
+        "tm_02",
+        "tm_03",
+        "pc_06",
+        "et_05",
+        "gr_05",
+        "gr_12",
+        "tm_05"
+      ],
+      "chainStarted": [
+        "chain_community",
+        "chain_growth"
+      ],
+      "chainCompleted": [
+        "chain_community",
+        "chain_growth"
+      ],
+      "eventCount": 14,
+      "years": 8,
+      "avgAnnualScore": 60.49,
+      "maxAnnualScore": 62.8,
+      "maxRecentAverage": 62.5,
+      "maxFit": 45.8,
+      "bugs": {
+        "outOfBounds": 0,
+        "rankJump": 0,
+        "duplicateSettlement": 0,
+        "noLegalChoice": 0,
+        "actionErrors": 0,
+        "saveErrors": 0
+      },
+      "errorSamples": []
+    },
+    {
+      "seed": "S-egraran-02",
+      "difficulty": "easy",
+      "presetId": "grassroots",
+      "presetName": "基层实干型",
+      "strategy": "random",
+      "timeMode": "standard",
+      "endingTitle": "厅级退休",
+      "endingReason": "retirement",
+      "finalRank": 5,
+      "finalRankName": "副厅级",
+      "age": 60,
+      "yearsServed": 37,
+      "promotions": 5,
+      "scores": {
+        "career": 100,
+        "publicValue": 71.6,
+        "personalLife": 48.3,
+        "healthIntegrity": 61.4,
+        "overall": 73.4
+      },
+      "achievements": [
+        "first_promotion",
+        "crisis_solver",
+        "chain_master",
+        "cross_domain",
+        "grassroots_ten",
+        "comeback",
+        "health_guard",
+        "reform_architect",
+        "long_service",
+        "department_retire"
+      ],
+      "triggeredEventIds": [
+        "et_01",
+        "tm_06",
+        "em_01",
+        "tm_05",
+        "em_02",
+        "pc_01",
+        "pc_02",
+        "ec_04",
+        "em_03",
+        "gr_10",
+        "pc_03",
+        "ec_05",
+        "ec_06",
+        "tm_04",
+        "gr_04",
+        "pc_07",
+        "et_05",
+        "em_04",
+        "ec_01",
+        "tm_01",
+        "ec_02",
+        "tm_02",
+        "tm_03",
+        "pl_04",
+        "ec_03",
+        "gr_11",
+        "gr_05",
+        "gr_06",
+        "pc_06",
+        "em_05",
+        "pc_09",
+        "gr_01",
+        "gr_02",
+        "pc_10",
+        "gr_03",
+        "pc_04",
+        "pc_11",
+        "tm_10",
+        "ec_11",
+        "tm_08",
+        "em_06",
+        "et_06",
+        "pc_05",
+        "gr_12",
+        "et_02",
+        "tm_11",
+        "et_08",
+        "pc_12",
+        "em_07",
+        "tm_09",
+        "et_10",
+        "sp_01",
+        "sp_02",
+        "pl_07",
+        "et_11",
+        "et_09",
+        "sp_03",
+        "em_08",
+        "ec_13",
+        "sp_04",
+        "gr_13",
+        "pc_08",
+        "tm_12",
+        "et_07",
+        "tm_13",
+        "pl_01",
+        "ec_12",
+        "pl_02",
+        "ec_15"
+      ],
+      "chainStarted": [
+        "chain_crisis",
+        "chain_environment",
+        "chain_fiscal",
+        "chain_industry",
+        "chain_growth",
+        "chain_community",
+        "chain_reform",
+        "chain_health"
+      ],
+      "chainCompleted": [
+        "chain_crisis",
+        "chain_environment",
+        "chain_fiscal",
+        "chain_growth",
+        "chain_industry",
+        "chain_community",
+        "chain_reform"
+      ],
+      "eventCount": 74,
+      "years": 37,
+      "avgAnnualScore": 67.25,
+      "maxAnnualScore": 75,
+      "maxRecentAverage": 74.9,
+      "maxFit": 60.7,
+      "bugs": {
+        "outOfBounds": 0,
+        "rankJump": 0,
+        "duplicateSettlement": 0,
+        "noLegalChoice": 0,
+        "actionErrors": 0,
+        "saveErrors": 0
+      },
+      "errorSamples": []
+    },
+    {
+      "seed": "S-egraran-03",
+      "difficulty": "easy",
+      "presetId": "grassroots",
+      "presetName": "基层实干型",
+      "strategy": "random",
+      "timeMode": "standard",
+      "endingTitle": "落马",
+      "endingReason": "disgrace",
+      "finalRank": 1,
+      "finalRankName": "副科级",
+      "age": 27,
+      "yearsServed": 5,
+      "promotions": 1,
+      "scores": {
+        "career": 23.5,
+        "publicValue": 59.2,
+        "personalLife": 58.9,
+        "healthIntegrity": 77.5,
+        "overall": 40
+      },
+      "achievements": [
+        "first_promotion"
+      ],
+      "triggeredEventIds": [
+        "et_01",
+        "gr_05",
+        "em_01",
+        "gr_06",
+        "em_02",
+        "tm_05",
+        "et_02",
+        "et_05"
+      ],
+      "chainStarted": [
+        "chain_crisis"
+      ],
+      "chainCompleted": [],
+      "eventCount": 8,
+      "years": 5,
+      "avgAnnualScore": 59.58,
+      "maxAnnualScore": 60.8,
+      "maxRecentAverage": 60.4,
+      "maxFit": 43.8,
+      "bugs": {
+        "outOfBounds": 0,
+        "rankJump": 0,
+        "duplicateSettlement": 0,
+        "noLegalChoice": 0,
+        "actionErrors": 0,
+        "saveErrors": 0
+      },
+      "errorSamples": []
+    },
+    {
+      "seed": "S-egraran-04",
+      "difficulty": "easy",
+      "presetId": "grassroots",
+      "presetName": "基层实干型",
+      "strategy": "random",
+      "timeMode": "standard",
+      "endingTitle": "落马",
+      "endingReason": "disgrace",
+      "finalRank": 1,
+      "finalRankName": "副科级",
+      "age": 30,
+      "yearsServed": 8,
+      "promotions": 1,
+      "scores": {
+        "career": 33.7,
+        "publicValue": 67.5,
+        "personalLife": 57,
+        "healthIntegrity": 77.4,
+        "overall": 40
+      },
+      "achievements": [
+        "first_promotion",
+        "cross_domain",
+        "chain_master"
+      ],
+      "triggeredEventIds": [
+        "et_01",
+        "tm_01",
+        "tm_02",
+        "gr_04",
+        "tm_03",
+        "tm_06",
+        "pc_09",
+        "ec_01",
+        "ec_02",
+        "gr_01",
+        "gr_02",
+        "pl_04",
+        "ec_03",
+        "gr_03"
+      ],
+      "chainStarted": [
+        "chain_growth",
+        "chain_industry",
+        "chain_community"
+      ],
+      "chainCompleted": [
+        "chain_growth",
+        "chain_industry",
+        "chain_community"
+      ],
+      "eventCount": 14,
+      "years": 8,
+      "avgAnnualScore": 61.63,
+      "maxAnnualScore": 65,
+      "maxRecentAverage": 64.2,
+      "maxFit": 45.2,
+      "bugs": {
+        "outOfBounds": 0,
+        "rankJump": 0,
+        "duplicateSettlement": 0,
+        "noLegalChoice": 0,
+        "actionErrors": 0,
+        "saveErrors": 0
+      },
+      "errorSamples": []
+    },
+    {
+      "seed": "S-egraran-05",
+      "difficulty": "easy",
+      "presetId": "grassroots",
+      "presetName": "基层实干型",
+      "strategy": "random",
+      "timeMode": "standard",
+      "endingTitle": "处级退休",
+      "endingReason": "retirement",
+      "finalRank": 4,
+      "finalRankName": "正处级",
+      "age": 60,
+      "yearsServed": 37,
+      "promotions": 4,
+      "scores": {
+        "career": 89,
+        "publicValue": 69.7,
+        "personalLife": 29.8,
+        "healthIntegrity": 47.7,
+        "overall": 63.1
+      },
+      "achievements": [
+        "first_promotion",
+        "crisis_solver",
+        "cross_domain",
+        "chain_master",
+        "grassroots_ten",
+        "comeback",
+        "reform_architect",
+        "long_service",
+        "department_retire"
+      ],
+      "triggeredEventIds": [
+        "et_01",
+        "gr_05",
+        "gr_04",
+        "gr_01",
+        "gr_02",
+        "em_01",
+        "gr_03",
+        "em_02",
+        "em_04",
+        "tm_09",
+        "em_03",
+        "pc_07",
+        "tm_06",
+        "ec_01",
+        "ec_02",
+        "gr_11",
+        "ec_04",
+        "et_02",
+        "ec_03",
+        "tm_01",
+        "ec_05",
+        "tm_02",
+        "ec_06",
+        "tm_03",
+        "gr_13",
+        "ec_08",
+        "gr_12",
+        "pc_01",
+        "pc_02",
+        "et_06",
+        "pl_07",
+        "pc_05",
+        "pc_03",
+        "pl_01",
+        "pc_10",
+        "pc_11",
+        "pl_02",
+        "tm_07",
+        "et_08",
+        "em_05",
+        "pl_03",
+        "pl_06",
+        "pl_04",
+        "pl_08",
+        "et_09",
+        "et_10",
+        "em_07",
+        "sp_01",
+        "sp_02",
+        "et_05",
+        "em_06",
+        "tm_10",
+        "sp_03",
+        "et_07",
+        "em_08",
+        "et_03",
+        "tm_12",
+        "tm_08",
+        "et_04",
+        "pc_08",
+        "et_11",
+        "pc_12",
+        "tm_11",
+        "gr_09",
+        "pl_05",
+        "pc_06"
+      ],
+      "chainStarted": [
+        "chain_community",
+        "chain_crisis",
+        "chain_industry",
+        "chain_fiscal",
+        "chain_growth",
+        "chain_environment",
+        "chain_health",
+        "chain_reform"
+      ],
+      "chainCompleted": [
+        "chain_community",
+        "chain_crisis",
+        "chain_industry",
+        "chain_fiscal",
+        "chain_growth",
+        "chain_environment",
+        "chain_health",
+        "chain_reform"
+      ],
+      "eventCount": 71,
+      "years": 37,
+      "avgAnnualScore": 67.06,
+      "maxAnnualScore": 72.1,
+      "maxRecentAverage": 72,
+      "maxFit": 57.6,
+      "bugs": {
+        "outOfBounds": 0,
+        "rankJump": 0,
+        "duplicateSettlement": 0,
+        "noLegalChoice": 0,
+        "actionErrors": 0,
+        "saveErrors": 0
+      },
+      "errorSamples": []
+    },
+    {
+      "seed": "S-egraran-06",
+      "difficulty": "easy",
+      "presetId": "grassroots",
+      "presetName": "基层实干型",
+      "strategy": "random",
+      "timeMode": "standard",
+      "endingTitle": "落马",
+      "endingReason": "disgrace",
+      "finalRank": 2,
+      "finalRankName": "正科级",
+      "age": 37,
+      "yearsServed": 15,
+      "promotions": 2,
+      "scores": {
+        "career": 46,
+        "publicValue": 65.9,
+        "personalLife": 59.2,
+        "healthIntegrity": 73.5,
+        "overall": 40
+      },
+      "achievements": [
+        "first_promotion",
+        "cross_domain",
+        "grassroots_ten"
+      ],
+      "triggeredEventIds": [
+        "et_01",
+        "gr_05",
+        "gr_11",
+        "em_04",
+        "gr_07",
+        "pc_01",
+        "pc_02",
+        "pc_10",
+        "et_05",
+        "gr_06",
+        "pc_03",
+        "gr_12",
+        "tm_06",
+        "tm_04",
+        "pl_04",
+        "pl_05",
+        "pl_07",
+        "et_02",
+        "em_05",
+        "tm_07",
+        "ec_01",
+        "pl_08",
+        "ec_02",
+        "gr_13",
+        "pc_04",
+        "tm_08",
+        "ec_03",
+        "ec_04"
+      ],
+      "chainStarted": [
+        "chain_environment",
+        "chain_industry",
+        "chain_fiscal"
+      ],
+      "chainCompleted": [
+        "chain_environment",
+        "chain_industry"
+      ],
+      "eventCount": 28,
+      "years": 15,
+      "avgAnnualScore": 62.88,
+      "maxAnnualScore": 66.9,
+      "maxRecentAverage": 66.3,
+      "maxFit": 48.1,
+      "bugs": {
+        "outOfBounds": 0,
+        "rankJump": 0,
+        "duplicateSettlement": 0,
+        "noLegalChoice": 0,
+        "actionErrors": 0,
+        "saveErrors": 0
+      },
+      "errorSamples": []
+    },
+    {
+      "seed": "S-egraran-07",
+      "difficulty": "easy",
+      "presetId": "grassroots",
+      "presetName": "基层实干型",
+      "strategy": "random",
+      "timeMode": "standard",
+      "endingTitle": "落马",
+      "endingReason": "disgrace",
+      "finalRank": 3,
+      "finalRankName": "副处级",
+      "age": 44,
+      "yearsServed": 22,
+      "promotions": 3,
+      "scores": {
+        "career": 64.3,
+        "publicValue": 67.8,
+        "personalLife": 59.2,
+        "healthIntegrity": 72.2,
+        "overall": 40
+      },
+      "achievements": [
+        "first_promotion",
+        "cross_domain",
+        "chain_master",
+        "grassroots_ten",
+        "comeback",
+        "crisis_solver"
+      ],
+      "triggeredEventIds": [
+        "et_01",
+        "tm_01",
+        "tm_02",
+        "ec_01",
+        "tm_03",
+        "ec_02",
+        "tm_05",
+        "pc_09",
+        "ec_03",
+        "em_06",
+        "et_04",
+        "ec_07",
+        "gr_01",
+        "et_05",
+        "gr_02",
+        "ec_11",
+        "gr_03",
+        "gr_05",
+        "pc_07",
+        "pl_08",
+        "pc_01",
+        "gr_12",
+        "pc_02",
+        "gr_13",
+        "et_06",
+        "em_05",
+        "pc_03",
+        "tm_04",
+        "tm_11",
+        "pc_06",
+        "gr_10",
+        "pc_10",
+        "et_10",
+        "tm_09",
+        "tm_06",
+        "pl_05",
+        "gr_11",
+        "pc_11",
+        "em_01",
+        "et_03",
+        "em_02",
+        "tm_07"
+      ],
+      "chainStarted": [
+        "chain_growth",
+        "chain_industry",
+        "chain_community",
+        "chain_environment",
+        "chain_crisis"
+      ],
+      "chainCompleted": [
+        "chain_growth",
+        "chain_industry",
+        "chain_community",
+        "chain_environment"
+      ],
+      "eventCount": 42,
+      "years": 22,
+      "avgAnnualScore": 65.84,
+      "maxAnnualScore": 71,
+      "maxRecentAverage": 70.5,
+      "maxFit": 51.5,
+      "bugs": {
+        "outOfBounds": 0,
+        "rankJump": 0,
+        "duplicateSettlement": 0,
+        "noLegalChoice": 0,
+        "actionErrors": 0,
+        "saveErrors": 0
+      },
+      "errorSamples": []
+    },
+    {
+      "seed": "S-egraran-08",
+      "difficulty": "easy",
+      "presetId": "grassroots",
+      "presetName": "基层实干型",
+      "strategy": "random",
+      "timeMode": "standard",
+      "endingTitle": "落马",
+      "endingReason": "disgrace",
+      "finalRank": 2,
+      "finalRankName": "正科级",
+      "age": 35,
+      "yearsServed": 13,
+      "promotions": 2,
+      "scores": {
+        "career": 47.2,
+        "publicValue": 67.4,
+        "personalLife": 63.9,
+        "healthIntegrity": 79.2,
+        "overall": 40
+      },
+      "achievements": [
+        "first_promotion",
+        "crisis_solver",
+        "cross_domain",
+        "chain_master",
+        "grassroots_ten"
+      ],
+      "triggeredEventIds": [
+        "et_01",
+        "em_01",
+        "em_02",
+        "gr_01",
+        "gr_02",
+        "et_02",
+        "em_03",
+        "gr_03",
+        "gr_05",
+        "gr_09",
+        "pc_09",
+        "ec_01",
+        "ec_02",
+        "gr_11",
+        "pc_07",
+        "et_03",
+        "ec_03",
+        "tm_04",
+        "sp_01",
+        "gr_13",
+        "sp_02",
+        "pc_08",
+        "em_07",
+        "tm_05"
+      ],
+      "chainStarted": [
+        "chain_crisis",
+        "chain_community",
+        "chain_industry",
+        "chain_reform"
+      ],
+      "chainCompleted": [
+        "chain_crisis",
+        "chain_community",
+        "chain_industry"
+      ],
+      "eventCount": 24,
+      "years": 13,
+      "avgAnnualScore": 61.13,
+      "maxAnnualScore": 64.1,
+      "maxRecentAverage": 63.8,
+      "maxFit": 46.9,
+      "bugs": {
+        "outOfBounds": 0,
+        "rankJump": 0,
+        "duplicateSettlement": 0,
+        "noLegalChoice": 0,
+        "actionErrors": 0,
+        "saveErrors": 0
+      },
+      "errorSamples": []
+    },
+    {
+      "seed": "S-egraran-09",
+      "difficulty": "easy",
+      "presetId": "grassroots",
+      "presetName": "基层实干型",
+      "strategy": "random",
+      "timeMode": "standard",
+      "endingTitle": "落马",
+      "endingReason": "disgrace",
+      "finalRank": 2,
+      "finalRankName": "正科级",
+      "age": 31,
+      "yearsServed": 9,
+      "promotions": 2,
+      "scores": {
+        "career": 45.6,
+        "publicValue": 67.8,
+        "personalLife": 54,
+        "healthIntegrity": 77.4,
+        "overall": 40
+      },
+      "achievements": [
+        "first_promotion",
+        "cross_domain",
+        "chain_master"
+      ],
+      "triggeredEventIds": [
+        "et_01",
+        "tm_01",
+        "tm_02",
+        "gr_07",
+        "tm_03",
+        "ec_04",
+        "et_03",
+        "em_06",
+        "ec_05",
+        "ec_01",
+        "ec_06",
+        "ec_02",
+        "ec_08",
+        "pc_07",
+        "ec_03",
+        "sp_01"
+      ],
+      "chainStarted": [
+        "chain_growth",
+        "chain_fiscal",
+        "chain_industry",
+        "chain_reform"
+      ],
+      "chainCompleted": [
+        "chain_growth",
+        "chain_fiscal",
+        "chain_industry"
+      ],
+      "eventCount": 16,
+      "years": 9,
+      "avgAnnualScore": 62.01,
+      "maxAnnualScore": 66.9,
+      "maxRecentAverage": 65.9,
+      "maxFit": 45.3,
+      "bugs": {
+        "outOfBounds": 0,
+        "rankJump": 0,
+        "duplicateSettlement": 0,
+        "noLegalChoice": 0,
+        "actionErrors": 0,
+        "saveErrors": 0
+      },
+      "errorSamples": []
+    },
+    {
+      "seed": "S-egraran-10",
+      "difficulty": "easy",
+      "presetId": "grassroots",
+      "presetName": "基层实干型",
+      "strategy": "random",
+      "timeMode": "standard",
+      "endingTitle": "落马",
+      "endingReason": "disgrace",
+      "finalRank": 2,
+      "finalRankName": "正科级",
+      "age": 33,
+      "yearsServed": 11,
+      "promotions": 2,
+      "scores": {
+        "career": 42.4,
+        "publicValue": 64.1,
+        "personalLife": 55.4,
+        "healthIntegrity": 78.9,
+        "overall": 40
+      },
+      "achievements": [
+        "first_promotion",
+        "cross_domain",
+        "crisis_solver",
+        "grassroots_ten"
+      ],
+      "triggeredEventIds": [
+        "et_01",
+        "pl_08",
+        "tm_06",
+        "em_04",
+        "gr_05",
+        "tm_01",
+        "tm_02",
+        "gr_10",
+        "tm_03",
+        "tm_04",
+        "pc_04",
+        "pl_04",
+        "pc_10",
+        "pl_05",
+        "ec_01",
+        "em_01",
+        "ec_02",
+        "em_02",
+        "et_05",
+        "em_05"
+      ],
+      "chainStarted": [
+        "chain_growth",
+        "chain_industry",
+        "chain_crisis"
+      ],
+      "chainCompleted": [
+        "chain_growth"
+      ],
+      "eventCount": 20,
+      "years": 11,
+      "avgAnnualScore": 62.62,
+      "maxAnnualScore": 67.5,
+      "maxRecentAverage": 66.6,
+      "maxFit": 46.4,
+      "bugs": {
+        "outOfBounds": 0,
+        "rankJump": 0,
+        "duplicateSettlement": 0,
+        "noLegalChoice": 0,
+        "actionErrors": 0,
+        "saveErrors": 0
+      },
+      "errorSamples": []
+    },
+    {
+      "seed": "S-egraran-11",
+      "difficulty": "easy",
+      "presetId": "grassroots",
+      "presetName": "基层实干型",
+      "strategy": "random",
+      "timeMode": "standard",
+      "endingTitle": "厅级退休",
+      "endingReason": "retirement",
+      "finalRank": 5,
+      "finalRankName": "副厅级",
+      "age": 60,
+      "yearsServed": 37,
+      "promotions": 5,
+      "scores": {
+        "career": 100,
+        "publicValue": 72.1,
+        "personalLife": 43.8,
+        "healthIntegrity": 59,
+        "overall": 72.2
+      },
+      "achievements": [
+        "first_promotion",
+        "crisis_solver",
+        "cross_domain",
+        "grassroots_ten",
+        "chain_master",
+        "reform_architect",
+        "clean_record",
+        "long_service",
+        "comeback",
+        "department_retire"
+      ],
+      "triggeredEventIds": [
+        "et_01",
+        "em_04",
+        "gr_10",
+        "em_01",
+        "em_02",
+        "pc_07",
+        "pc_10",
+        "pc_09",
+        "em_03",
+        "tm_06",
+        "pc_06",
+        "et_02",
+        "gr_12",
+        "em_06",
+        "ec_08",
+        "ec_04",
+        "pc_01",
+        "et_03",
+        "ec_05",
+        "pc_02",
+        "ec_06",
+        "pl_01",
+        "pc_03",
+        "tm_08",
+        "pl_02",
+        "tm_10",
+        "tm_01",
+        "gr_08",
+        "pl_03",
+        "tm_02",
+        "tm_03",
+        "gr_01",
+        "gr_02",
+        "em_07",
+        "gr_03",
+        "sp_01",
+        "sp_02",
+        "ec_01",
+        "ec_02",
+        "sp_03",
+        "tm_09",
+        "ec_03",
+        "pc_04",
+        "tm_04",
+        "pc_12",
+        "tm_07",
+        "et_06",
+        "et_05",
+        "et_11",
+        "et_10",
+        "pl_07",
+        "pl_05",
+        "gr_11",
+        "tm_12",
+        "em_05",
+        "pc_11",
+        "et_09",
+        "em_08",
+        "et_08",
+        "ec_15",
+        "ec_12",
+        "et_04",
+        "pl_04",
+        "ec_11",
+        "ec_10",
+        "pl_06",
+        "gr_13",
+        "em_09",
+        "sp_04"
+      ],
+      "chainStarted": [
+        "chain_crisis",
+        "chain_fiscal",
+        "chain_environment",
+        "chain_health",
+        "chain_growth",
+        "chain_community",
+        "chain_reform",
+        "chain_industry"
+      ],
+      "chainCompleted": [
+        "chain_crisis",
+        "chain_fiscal",
+        "chain_environment",
+        "chain_health",
+        "chain_growth",
+        "chain_community",
+        "chain_reform",
+        "chain_industry"
+      ],
+      "eventCount": 74,
+      "years": 37,
+      "avgAnnualScore": 70.44,
+      "maxAnnualScore": 75.8,
+      "maxRecentAverage": 75.7,
+      "maxFit": 58.8,
+      "bugs": {
+        "outOfBounds": 0,
+        "rankJump": 0,
+        "duplicateSettlement": 0,
+        "noLegalChoice": 0,
+        "actionErrors": 0,
+        "saveErrors": 0
+      },
+      "errorSamples": []
+    },
+    {
+      "seed": "S-egraran-12",
+      "difficulty": "easy",
+      "presetId": "grassroots",
+      "presetName": "基层实干型",
+      "strategy": "random",
+      "timeMode": "standard",
+      "endingTitle": "身心透支",
+      "endingReason": "health",
+      "finalRank": 2,
+      "finalRankName": "正科级",
+      "age": 32,
+      "yearsServed": 10,
+      "promotions": 2,
+      "scores": {
+        "career": 46,
+        "publicValue": 67.5,
+        "personalLife": 58.7,
+        "healthIntegrity": 79.6,
+        "overall": 61.7
+      },
+      "achievements": [
+        "first_promotion",
+        "cross_domain",
+        "comeback",
+        "chain_master"
+      ],
+      "triggeredEventIds": [
+        "et_01",
+        "tm_01",
+        "tm_02",
+        "et_03",
+        "tm_03",
+        "gr_05",
+        "tm_05",
+        "pc_01",
+        "pc_02",
+        "et_02",
+        "gr_12",
+        "pl_01",
+        "pc_03",
+        "gr_10",
+        "pl_02",
+        "gr_01",
+        "gr_02",
+        "tm_10",
+        "pl_03"
+      ],
+      "chainStarted": [
+        "chain_growth",
+        "chain_environment",
+        "chain_health",
+        "chain_community"
+      ],
+      "chainCompleted": [
+        "chain_growth",
+        "chain_environment",
+        "chain_health"
+      ],
+      "eventCount": 19,
+      "years": 10,
+      "avgAnnualScore": 60.21,
+      "maxAnnualScore": 65,
+      "maxRecentAverage": 63.8,
+      "maxFit": 45.7,
+      "bugs": {
+        "outOfBounds": 0,
+        "rankJump": 0,
+        "duplicateSettlement": 0,
+        "noLegalChoice": 0,
+        "actionErrors": 0,
+        "saveErrors": 0
+      },
+      "errorSamples": []
+    }
+  ]
+}

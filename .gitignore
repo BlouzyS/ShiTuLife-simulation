@@ -1,0 +1,10 @@
+node_modules
+dist
+.pnpm-store
+test-results
+playwright-report
+*.local
+.DS_Store
+
+# 本地开发需求文档（不随项目发布）
+仕途人生_网页模拟游戏开发提示词.md
