@@ -39,6 +39,15 @@ pnpm preview    # 预览生产构建
 
 在浏览器中打开开发或预览地址即可游玩。
 
+### 在线试玩
+
+GitHub Pages 自动部署已配置在 `.github/workflows/deploy.yml`。推送到 `main` 后，GitHub Actions 会构建并发布 `dist/`：
+
+**在线地址：** https://blouzyS.github.io/ShiTuLife-simulation/
+
+如果首次打开显示 404，请到仓库的 **Actions** 页面确认 `Deploy to GitHub Pages` 工作流已完成，或在 **Settings → Pages** 中确认 Source 为 `GitHub Actions`。
+
+
 > 本工作区的 Node 由 DeepSeek Harness 运行时提供，未加入系统 PATH。如果命令行找不到 `node`/`pnpm`，请使用运行环境提供的 Node 可执行文件与 pnpm 入口；项目本身不依赖任何特定 IDE 或 APP。
 
 ### 关于 pnpm 配置与 Rollup WASM
