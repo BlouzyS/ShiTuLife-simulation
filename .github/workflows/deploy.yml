@@ -44,11 +44,11 @@ jobs:
           script: |
             const { owner, repo } = context.repo;
             try {
-              const { data } = await github.rest.pages.get({ owner, repo });
+              const { data } = await github.rest.repos.getPages({ owner, repo });
               core.info(`Pages already enabled: ${data.html_url}`);
             } catch (error) {
               if (error.status !== 404) throw error;
-              const { data } = await github.rest.pages.create({ owner, repo, build_type: 'workflow' });
+              const { data } = await github.rest.repos.createPagesSite({ owner, repo, build_type: 'workflow' });
               core.info(`Pages enabled: ${data.html_url}`);
             }
 
