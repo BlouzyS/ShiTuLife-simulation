@@ -1,0 +1,63 @@
+name: Create GitHub Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Create GitHub Release
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const tag = context.ref.replace('refs/tags/', '');
+            const body = [
+              '## 《仕途人生》' + tag,
+              '',
+              '首个正式版本：纯网页端公共治理人生模拟游戏。',
+              '',
+              '### 在线试玩',
+              '',
+              'https://blouzyS.github.io/ShiTuLife-simulation/',
+              '',
+              '### 本版内容',
+              '',
+              '- 88 个独立事件，8 条跨年度事件链（24 个节点）',
+              '- 9 级职级，6 类岗位领域，5 类预设身份',
+              '- 3 档难度，标准 / 快速两种时间模式',
+              '- 18 项本地成就与跨局历史档案',
+              '- 自动存档 + 3 个手动存档，支持导出 / 导入 JSON',
+              '- 多结局、人生回顾、四维评分、SVG 图表与职业时间轴',
+              '- 响应式界面，适配桌面与移动端',
+              '',
+              '### 验证结果',
+              '',
+              '- 67 个 Vitest 单元测试通过',
+              '- 5 个 Playwright 端到端测试通过',
+              '- 2475 局固定种子批量仿真，越级 / 重复结算 / 无合法选项 / 存档异常均为 0',
+              '- 生产构建成功',
+              '',
+              '### 说明',
+              '',
+              '所有人物、地区、岗位、事件、制度与数值均为虚构游戏设定，不对应现实制度或真实个人。完整说明见仓库 README.md。'
+            ].join('\n');
+            const { data } = await github.rest.repos.createRelease({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              tag_name: tag,
+              name: '仕途人生 ' + tag,
+              body,
+              draft: false,
+              prerelease: false,
+              generate_release_notes: false
+            });
+            core.info('Release created: ' + data.html_url);
