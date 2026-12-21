@@ -38,10 +38,22 @@ jobs:
       - name: Type check and build
         run: pnpm build
 
+      - name: Enable Pages if needed
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const { owner, repo } = context.repo;
+            try {
+              const { data } = await github.rest.pages.get({ owner, repo });
+              core.info(`Pages already enabled: ${data.html_url}`);
+            } catch (error) {
+              if (error.status !== 404) throw error;
+              const { data } = await github.rest.pages.create({ owner, repo, build_type: 'workflow' });
+              core.info(`Pages enabled: ${data.html_url}`);
+            }
+
       - name: Configure Pages
         uses: actions/configure-pages@v5
-        with:
-          enablement: true
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
