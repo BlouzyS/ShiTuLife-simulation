@@ -45,7 +45,13 @@ GitHub Pages 自动部署已配置在 `.github/workflows/deploy.yml`。推送到
 
 **在线地址：** https://blouzyS.github.io/ShiTuLife-simulation/
 
-如果首次打开显示 404，请到仓库的 **Actions** 页面确认 `Deploy to GitHub Pages` 工作流已完成，或在 **Settings → Pages** 中确认 Source 为 `GitHub Actions`。
+首次使用 GitHub Pages 时，需要仓库管理员在 GitHub 网页上手动开启一次：
+
+1. 打开仓库 **Settings → Pages**；
+2. 在 **Build and deployment** 中将 **Source** 选择为 **GitHub Actions**；
+3. 打开 **Actions** 页面，重新运行 `Deploy to GitHub Pages`（或再推送一次 `main`）。
+
+GitHub 默认的 Actions 令牌没有开启 Pages 的权限，因此这一步无法由工作流代替。启用后，工作流会自动构建并发布 `dist/`，之后每次推送 `main` 都会更新在线版本。
 
 
 > 本工作区的 Node 由 DeepSeek Harness 运行时提供，未加入系统 PATH。如果命令行找不到 `node`/`pnpm`，请使用运行环境提供的 Node 可执行文件与 pnpm 入口；项目本身不依赖任何特定 IDE 或 APP。
